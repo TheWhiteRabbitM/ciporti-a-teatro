@@ -62,16 +62,14 @@
 .st-foot__nav a { font-size: 16px; color: var(--bone); text-decoration: none; padding: var(--s2) 0; border-bottom: 2px solid transparent; }
 .st-foot__nav a:hover { border-color: var(--gold); }
 
-@media (max-width: 1080px) { .st .bar__nav a:not(.bar__cta):not(.bar__give) { display: inline; } .programma ol { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 1080px) { .programma ol { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 860px) {
   .st main { padding-top: 60px; }
-  .st .bar__nav a:not(.bar__cta):not(.bar__give) { display: none; }
   .atto { grid-template-columns: 1fr; gap: var(--s6); }
   .atto:nth-child(even) .vig { order: 0; }
   .programma ol { grid-template-columns: 1fr 1fr; }
   .programma li:last-child { grid-column: 1 / -1; }
 }
-@media (max-width: 420px) { .bar__cta { font-size: 15px; } }
 
 /* ---------- Sostienici ---------- */
 .dona { max-width: 1180px; margin: 0 auto; padding: clamp(56px, 11svh, 120px) var(--edge); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 5vw, 80px); align-items: center; }

@@ -371,7 +371,7 @@
   window.addEventListener("wheel", userScroll, { passive: true });
   window.addEventListener("touchstart", (e) => { if (!ctl.contains(e.target)) userScroll(); }, { passive: true });
   window.addEventListener("keydown", (e) => { if (["ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End", " "].includes(e.key) && e.target !== ctl) userScroll(); });
-  document.querySelectorAll(".bar a, #acts-bar button").forEach((el) => el.addEventListener("click", pause));
+  document.querySelectorAll(".bar a, .bar__toggle, #acts-bar button").forEach((el) => el.addEventListener("click", pause));
   /* parte da solo quando il sipario ha finito di aprirsi, se nessuno ha ancora toccato la pagina */
   if (!reduced) setTimeout(() => { if (!touched && storyProgress() < 0.004) play(); }, 5600);
   setCtl();
@@ -478,7 +478,8 @@
   /* i link a contatti, appuntamenti e iscrizione portano al punto dei titoli di coda in cui la voce e' al centro */
   document.querySelectorAll("a[data-credit]").forEach((a) => {
     a.addEventListener("click", (ev) => {
-      const el = document.querySelector(a.getAttribute("href"));
+      const frag = (a.getAttribute("href") || "").split("#")[1];
+      const el = frag && document.getElementById(frag);
       if (!el) return;
       ev.preventDefault();
       measureRoll();
@@ -489,6 +490,19 @@
       window.scrollTo({ top: top + pt * (story.offsetHeight - window.innerHeight), behavior: reduced ? "auto" : "smooth" });
     });
   });
+
+  /* arrivo da un'altra pagina (es. storia.html -> ./?vai=socio): si va dritti ai titoli di coda */
+  const vai = new URLSearchParams(location.search).get("vai");
+  if (vai) {
+    const link = document.querySelector('a[data-credit][href="#' + vai.replace(/[^a-z-]/g, "") + '"]');
+    if (link) {
+      touched = true; pause();
+      history.replaceState(null, "", location.pathname);
+      /* si parte solo a pagina, caratteri e immagini pronti: altrimenti la posizione dei titoli di coda e' sbagliata */
+      Promise.all([document.fonts ? document.fonts.ready : 0, new Promise((r) => (document.readyState === "complete" ? r() : window.addEventListener("load", r, { once: true })))])
+        .then(() => setTimeout(() => { measureRoll(); link.click(); }, 900));
+    }
+  }
 
   /* =====================================================================
      Appuntamenti da events.js
