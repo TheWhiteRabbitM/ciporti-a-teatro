@@ -14,9 +14,11 @@
   }
 
   /* foto in grande */
-  const items = [...document.querySelectorAll(".galleria li")].map((li) => {
-    const img = li.querySelector("img");
-    return { src: img.getAttribute("src"), alt: img.alt, cap: li.querySelector("p").textContent };
+  /* ogni foto ha il suo numero (data-photo): l'ordine nella pagina non conta */
+  const items = [];
+  document.querySelectorAll(".galleria li").forEach((li) => {
+    const img = li.querySelector("img"), btn = li.querySelector("button[data-photo]");
+    if (btn) items[+btn.dataset.photo] = { src: img.getAttribute("src"), alt: img.alt, cap: li.querySelector("p").textContent };
   });
   const lb = document.getElementById("lb"), lbImg = document.getElementById("lb-img"), lbCap = document.getElementById("lb-cap");
   let cur = 0;

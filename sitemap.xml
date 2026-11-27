@@ -12,5 +12,19 @@
       <video:content_loc>https://ciportiateatro.it/assets/archivio/montaggio.mp4</video:content_loc>
       <video:duration>62</video:duration>
     </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://ciportiateatro.it/assets/archivio/intro.jpg</video:thumbnail_loc>
+      <video:title>In 15 secondi: il teatro di Caselle in Pittari</video:title>
+      <video:description>L'intro a mosaico di CIPorti a teatro?: sette spezzoni dagli spettacoli, tutti insieme.</video:description>
+      <video:content_loc>https://ciportiateatro.it/assets/archivio/intro.mp4</video:content_loc>
+      <video:duration>15</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://ciportiateatro.it/assets/archivio/applausi.jpg</video:thumbnail_loc>
+      <video:title>Gli applausi: lo spettacolo di CIPorti a teatro?</video:title>
+      <video:description>L'inchino finale, gli applausi e una scena a due dall'ultima messa in scena, che si replica il 27 dicembre e il 3 gennaio.</video:description>
+      <video:content_loc>https://ciportiateatro.it/assets/archivio/applausi.mp4</video:content_loc>
+      <video:duration>49</video:duration>
+    </video:video>
   </url>
 </urlset>

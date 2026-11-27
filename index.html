@@ -28,7 +28,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="preload" href="assets/fonts/Fraunces-Display-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=20261127c">
+<link rel="stylesheet" href="style.css?v=20261128b">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -81,6 +81,93 @@
     "giornate ecologiche",
     "visite guidate",
     "promozione del territorio"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Event",
+      "name": "Lo spettacolo di CIPorti a teatro? a Caselle in Pittari",
+      "startDate": "2026-12-27T21:00:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "inLanguage": "it",
+      "description": "Spettacolo teatrale di CIPorti a teatro?, associazione di promozione sociale di Caselle in Pittari, nel Vallo del Bussento. Ingresso libero.",
+      "image": [
+        "https://ciportiateatro.it/assets/archivio/mosaico.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Aula Springer, istituto scolastico di Caselle in Pittari",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Caselle in Pittari",
+          "addressRegion": "SA",
+          "postalCode": "84030",
+          "addressCountry": "IT"
+        }
+      },
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ciportiateatro.it/"
+      },
+      "organizer": {
+        "@type": "NGO",
+        "name": "CIPorti a teatro?",
+        "url": "https://ciportiateatro.it/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "CIPorti a teatro?"
+      }
+    },
+    {
+      "@type": "Event",
+      "name": "Lo spettacolo di CIPorti a teatro? a Caselle in Pittari, replica",
+      "startDate": "2027-01-03T21:00:00+01:00",
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "inLanguage": "it",
+      "description": "Spettacolo teatrale di CIPorti a teatro?, associazione di promozione sociale di Caselle in Pittari, nel Vallo del Bussento. Ingresso libero.",
+      "image": [
+        "https://ciportiateatro.it/assets/archivio/mosaico.jpg"
+      ],
+      "location": {
+        "@type": "Place",
+        "name": "Aula Springer, istituto scolastico di Caselle in Pittari",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Caselle in Pittari",
+          "addressRegion": "SA",
+          "postalCode": "84030",
+          "addressCountry": "IT"
+        }
+      },
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://ciportiateatro.it/"
+      },
+      "organizer": {
+        "@type": "NGO",
+        "name": "CIPorti a teatro?",
+        "url": "https://ciportiateatro.it/"
+      },
+      "performer": {
+        "@type": "PerformingGroup",
+        "name": "CIPorti a teatro?"
+      }
+    }
   ]
 }
 </script>
@@ -157,6 +244,7 @@
         <img src="assets/simbolo-negativo.svg" alt="" width="200" height="188">
         <h1 id="titolo">CIPorti <em>a teatro?</em><span class="sr"> – teatro amatoriale e associazione di promozione sociale a Caselle in Pittari, nel Vallo del Bussento</span></h1>
         <p>Associazione di promozione sociale · Caselle in Pittari, Cilento</p>
+        <p class="crest__date">Lo spettacolo torna in scena: 27 dicembre e 3 gennaio, ore 21.00 · Aula Springer</p>
       </div>
 
       <!-- invito a scorrere: compare a sipario aperto e sparisce appena si scende -->
@@ -248,6 +336,9 @@
           <h2 class="cr__head">Prossimamente</h2>
           <dl class="cr__rows" id="events-list"></dl>
           <p class="cr__note" id="events-empty" hidden>Nuovi spettacoli e giornate in preparazione.<br>Per sapere quando, scrivici o chiamaci.</p>
+          <div class="actions">
+            <a class="btn btn--line" href="assets/locandina/locandina-spettacolo.pdf" download>Scarica la locandina</a>
+          </div>
         </section>
 
         <section class="cr" id="paese">
@@ -305,9 +396,9 @@
 
 </main>
 
-<script src="events.js?v=20261127c"></script>
-<script src="curtain.js?v=20261127c"></script>
-<script src="personaggi.js?v=20261127c"></script>
-<script src="script.js?v=20261127c"></script>
+<script src="events.js?v=20261128b"></script>
+<script src="curtain.js?v=20261128b"></script>
+<script src="personaggi.js?v=20261128b"></script>
+<script src="script.js?v=20261128b"></script>
 </body>
 </html>

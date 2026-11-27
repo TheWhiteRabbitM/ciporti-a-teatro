@@ -74,6 +74,7 @@ em { font-style: italic; font-weight: 400; }
 .crest { position: absolute; inset: 0; z-index: 4; display: grid; place-content: center; justify-items: center; gap: var(--s4); padding: 96px var(--edge) var(--s8); text-align: center; pointer-events: none; transition: opacity 700ms var(--ease) 1300ms; }
 .crest img { width: clamp(110px, 15vw, 220px); height: auto; }
 .crest h1 { font-size: clamp(48px, 8.4vw, 140px); line-height: 0.9; letter-spacing: -0.02em; text-shadow: 0 2px 0 rgb(0 0 0 / 0.25); }
+.crest .crest__date { margin-top: var(--s2); padding: var(--s2) var(--s4); border: 2px solid var(--gold); color: var(--gold); font: 500 clamp(15px, 1.3vw, 19px)/1.3 var(--text); text-wrap: balance; }
 .crest h1 em { color: var(--gold); }
 .crest p { font-size: clamp(17px, 1.5vw, 22px); color: rgb(239 227 204 / 0.85); }
 .is-open .crest { opacity: 0; }
