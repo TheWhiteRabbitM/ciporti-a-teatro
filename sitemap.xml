@@ -1,7 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url><loc>https://ciportiateatro.it/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://ciportiateatro.it/storia.html</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://ciportiateatro.it/sostienici.html</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://ciportiateatro.it/archivio.html</loc><lastmod>2026-11-27</lastmod></url>
+  <url>
+    <loc>https://ciportiateatro.it/archivio.html</loc><lastmod>2026-11-27</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://ciportiateatro.it/assets/archivio/montaggio.jpg</video:thumbnail_loc>
+      <video:title>Un po' di storia: il teatro a Caselle in Pittari</video:title>
+      <video:description>Un minuto di spezzoni dagli spettacoli del teatro amatoriale di Caselle in Pittari: teatro d'ombre, commedia in vernacolo casellese, partite a carte e il saluto finale della compagnia.</video:description>
+      <video:content_loc>https://ciportiateatro.it/assets/archivio/montaggio.mp4</video:content_loc>
+      <video:duration>62</video:duration>
+    </video:video>
+  </url>
 </urlset>
