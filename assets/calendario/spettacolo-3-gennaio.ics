@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//CIPorti a teatro?//Appuntamenti//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:spettacolo-2027-01-03@ciportiateatro.it
+DTSTAMP:20261128T090000Z
+DTSTART:20270103T200000Z
+DTEND:20270103T220000Z
+SUMMARY:Spettacolo di CIPorti a teatro?, replica (Caselle in Pittari)
+LOCATION:Aula Springer\, istituto scolastico di Caselle in Pittari (SA)
+DESCRIPTION:Spettacolo teatrale di CIPorti a teatro?. Ingresso libero. Informazioni: +39 348 297 4991 o hello@ciportiateatro.it. Tutte le date su https://ciportiateatro.it/appuntamenti.html
+URL:https://ciportiateatro.it/appuntamenti.html
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Stasera a teatro: lo spettacolo di CIPorti a teatro? alle 21.00
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

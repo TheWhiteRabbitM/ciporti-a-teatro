@@ -1,10 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://ciportiateatro.it/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://ciportiateatro.it/storia.html</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://ciportiateatro.it/sostienici.html</loc><lastmod>2026-11-27</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
-    <loc>https://ciportiateatro.it/archivio.html</loc><lastmod>2026-11-27</lastmod>
+    <loc>https://ciportiateatro.it/</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image><image:loc>https://ciportiateatro.it/assets/anteprima.jpg</image:loc><image:title>CIPorti a teatro? Teatro amatoriale a Caselle in Pittari</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://ciportiateatro.it/appuntamenti.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image><image:loc>https://ciportiateatro.it/assets/locandina/locandina-spettacolo.jpg</image:loc><image:title>Locandina dello spettacolo del 27 dicembre e del 3 gennaio</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://ciportiateatro.it/storia.html</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://ciportiateatro.it/archivio.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <image:image><image:loc>https://ciportiateatro.it/assets/archivio/mosaico.jpg</image:loc><image:title>Mosaico di foto e scene dagli spettacoli</image:title></image:image>
     <video:video>
       <video:thumbnail_loc>https://ciportiateatro.it/assets/archivio/montaggio.jpg</video:thumbnail_loc>
       <video:title>Un po' di storia: il teatro a Caselle in Pittari</video:title>
@@ -26,5 +39,9 @@
       <video:content_loc>https://ciportiateatro.it/assets/archivio/applausi.mp4</video:content_loc>
       <video:duration>49</video:duration>
     </video:video>
+  </url>
+  <url>
+    <loc>https://ciportiateatro.it/sostienici.html</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
 </urlset>
