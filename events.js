@@ -5,6 +5,6 @@
 */
 /* Quando cambia un appuntamento, aggiorna anche appuntamenti.html e i file in assets/calendario. */
 window.EVENTI = [
-  { data: "2026-12-27", ora: "21:00", titolo: "Lo spettacolo di CIPorti a teatro?", luogo: "Aula Springer, istituto scolastico di Caselle in Pittari", testo: "Ingresso libero. Si replica il 3 gennaio." },
-  { data: "2027-01-03", ora: "21:00", titolo: "Lo spettacolo di CIPorti a teatro?, replica", luogo: "Aula Springer, istituto scolastico di Caselle in Pittari", testo: "Ingresso libero." },
+  { data: "2026-12-27", ora: "21:00", titolo: "’Ngi penzu iu e Tri gatti, dui fimmine e ’nu ciucciu", luogo: "Aula Springer, istituto scolastico di Caselle in Pittari", testo: "Due atti unici di Dino Marsicano, regia di Ines Stella. Ingresso a offerta: 3 euro." },
+  { data: "2027-01-03", ora: "21:00", titolo: "’Ngi penzu iu e Tri gatti, dui fimmine e ’nu ciucciu, replica", luogo: "Aula Springer, istituto scolastico di Caselle in Pittari", testo: "Replica dei due atti unici di Dino Marsicano. Ingresso a offerta: 3 euro." },
 ];
