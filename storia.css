@@ -85,7 +85,7 @@
 .dona__copy { min-height: 36px; padding: 0 var(--s4); border: 2px solid var(--gold); background: transparent; color: var(--gold); font: 500 15px/1 var(--text); cursor: pointer; }
 .dona__copy:hover { background: var(--gold); color: var(--ink); }
 .dona__wait { padding: var(--s4); border-left: 3px solid var(--gold); background: rgb(227 176 75 / 0.08); font-size: 17px; line-height: 1.55; }
-.dona__wait a, .modi a:not(.btn) { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.dona__wait a, .dona__note a, .modi a:not(.btn) { text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 4px; text-decoration-thickness: 2px; }
 .dona__note { font-size: 15px; color: rgb(239 227 204 / 0.65); }
 
 .usi, .modi { max-width: 1180px; margin: 0 auto; padding: clamp(48px, 9svh, 96px) var(--edge); border-top: 1px solid rgb(239 227 204 / 0.1); text-align: center; }
