@@ -28,4 +28,24 @@
   const onMq = () => { if (!mq.matches) set(false); sync(); };
   if (mq.addEventListener) mq.addEventListener("change", onMq); else mq.addListener(onMq);
   sync();
+
+  /* tema chiaro/scuro: solo pagine interne */
+  if (document.body.classList.contains("st")) {
+    const SOLE = '<svg class="i-sole" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg>';
+    const LUNA = '<svg class="i-luna" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg>';
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "tema-btn"; b.innerHTML = SOLE + LUNA;
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const apply = (chiaro, salva) => {
+      if (chiaro) root.dataset.tema = "chiaro"; else delete root.dataset.tema;
+      b.setAttribute("aria-pressed", String(chiaro));
+      b.setAttribute("aria-label", chiaro ? "Passa al tema scuro" : "Passa al tema chiaro");
+      b.title = chiaro ? "Tema scuro" : "Tema chiaro";
+      if (meta) meta.content = chiaro ? "#F6EFDF" : "#0B0705";
+      if (salva) { try { localStorage.setItem("tema", chiaro ? "chiaro" : "scuro"); } catch (e) {} }
+    };
+    apply(root.dataset.tema === "chiaro", false);
+    b.addEventListener("click", () => apply(root.dataset.tema !== "chiaro", true));
+    document.body.appendChild(b);
+  }
 })();
