@@ -287,3 +287,9 @@ html[data-tema="chiaro"] body:not(.st) .cr__loc img { filter: none; box-shadow: 
 body:not(.st) .tema-btn { top: 80px; bottom: auto; left: 12px; right: auto; }
 
 html[data-tema="chiaro"] .theatre__sticky:has(.credits.is-on) .dim { opacity: 1 !important; transition: opacity 500ms var(--ease); }
+
+/* home in tema chiaro: barra crema piena, senza la sfumatura grigia sopra il sipario */
+html[data-tema="chiaro"] body:not(.st) .bar:not(.is-solid) { background: #FBF6EA; box-shadow: 0 1px 0 rgb(var(--gold-rgb) / 0.55), 0 10px 28px rgb(60 30 10 / 0.22); }
+
+/* home in tema scuro: stessa barra piena, scura, con filo dorato (niente sfumatura sopra il sipario) */
+body:not(.st) .bar:not(.is-solid) { background: var(--bar-bg); box-shadow: 0 1px 0 rgb(var(--gold-rgb) / 0.45), 0 10px 28px rgb(0 0 0 / 0.5); }
