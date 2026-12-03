@@ -519,6 +519,10 @@
       dt.textContent = d.toLocaleDateString("it-IT", { day: "numeric", month: "long" }) + (e.ora ? `, ${e.ora}` : "");
       const dd = document.createElement("dd");
       dd.textContent = [e.titolo, e.luogo].filter(Boolean).join(", ");
+      if (e.prenota) {
+        const a = document.createElement("a"); a.href = e.prenota; a.target = "_blank"; a.rel = "noopener"; a.textContent = " Prenota su Luma";
+        dd.append(" · ", a);
+      }
       row.append(dt, dd);
       list.appendChild(row);
     });
