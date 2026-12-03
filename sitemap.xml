@@ -58,4 +58,40 @@
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
+  <url>
+    <loc>https://ciportiateatro.it/scuola-di-teatro.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://ciportiateatro.it/assets/archivio/scuola/gregoretti-lettura.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ciportiateatro.it/roma-fa-la-stupida-stasera.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://ciportiateatro.it/assets/archivio/roma-2016/roma-26.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ciportiateatro.it/na-santarella.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://ciportiateatro.it/assets/archivio/na-santarella/santarella-03.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ciportiateatro.it/natura-e-territorio.html</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://ciportiateatro.it/assets/archivio/natura/natura-04.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>

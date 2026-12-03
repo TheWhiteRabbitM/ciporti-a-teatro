@@ -355,3 +355,86 @@
 .rad p.prog__cr { margin-top: var(--s2); font-size: 13px; color: rgb(var(--bone-rgb) / 0.6); }
 .prog__cr a { text-decoration: underline; }
 @media (max-width: 560px) { .cam--foto { width: 84px; } }
+
+/* ---------- Album d'archivio, Scuola di teatro, hub per categoria ---------- */
+.briciole { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 var(--s2); font: 500 14px/1.4 var(--text); letter-spacing: 0.04em; color: rgb(var(--bone-rgb) / 0.7); }
+.briciole a { text-decoration: underline; text-decoration-color: rgb(var(--gold-rgb) / 0.6); text-underline-offset: 3px; }
+.briciole a:hover { color: var(--gold); }
+.galleria--album { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s4); }
+.galleria--album button { aspect-ratio: 3 / 2; }
+.galleria--album img { object-position: 50% 45%; }
+.alb-cap { display: none; }
+.galleria--epoca, .galleria--nat { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s6); }
+.galleria--epoca button { aspect-ratio: 4 / 5; }
+.galleria--epoca img { object-position: 50% 30%; }
+.galleria--nat button { aspect-ratio: 4 / 3; }
+@media (max-width: 1080px) { .galleria--album { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 760px) { .galleria--album, .galleria--epoca, .galleria--nat { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); } }
+@media (max-width: 460px) { .galleria--epoca { grid-template-columns: 1fr; } }
+
+.altri { display: grid; grid-template-columns: repeat(2, minmax(0, 360px)); gap: var(--s8); justify-content: center; text-align: left; }
+.altri__c { display: grid; gap: 4px; }
+.altri__c img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; box-shadow: 0 0 0 1px rgb(var(--gold-rgb) / 0.45); margin-bottom: var(--s2); transition: transform 300ms var(--ease); }
+.altri__c:hover img { transform: translateY(-4px); }
+.altri__c b { font: 600 clamp(20px, 1.8vw, 26px)/1.15 var(--display); }
+.altri__c span { font: italic 400 17px/1.3 var(--display); color: var(--gold); }
+@media (max-width: 640px) { .altri { grid-template-columns: 1fr; } }
+
+/* hub per categoria */
+.cat__griglia { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s8); text-align: left; align-items: start; }
+.cat__col { display: grid; gap: var(--s3); align-content: start; padding-top: var(--s4); border-top: 3px solid var(--gold); scroll-margin-top: 90px; }
+.cat__col h3 { margin: 0; font: 600 clamp(26px, 2.6vw, 36px)/1.05 var(--display); }
+.cat__col > p { margin: 0 0 var(--s3); font: italic 400 18px/1.4 var(--display); color: rgb(var(--bone-rgb) / 0.8); }
+.cat__lista { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
+.cat__card { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: var(--s4); align-items: center; padding: var(--s2); background: var(--panel); box-shadow: 0 0 0 1px rgb(var(--gold-rgb) / 0.35); transition: box-shadow 200ms var(--ease), transform 200ms var(--ease); }
+.cat__card:hover { box-shadow: 0 0 0 2px var(--gold); transform: translateY(-2px); }
+.cat__card img { width: 112px; height: 84px; object-fit: cover; }
+.cat__card b { display: block; font: 600 19px/1.2 var(--display); }
+.cat__card i { display: block; margin-top: 2px; font: 400 14px/1.35 var(--text); font-style: normal; color: rgb(var(--bone-rgb) / 0.72); }
+@media (max-width: 1080px) { .cat__griglia { grid-template-columns: 1fr; gap: var(--s10); } }
+
+/* scuola di teatro */
+.strumenti { list-style: none; margin: 0 auto var(--s10); padding: 0; max-width: 1000px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--s5, 20px); text-align: left; counter-reset: s; }
+.strumenti li { counter-increment: s; display: grid; gap: 6px; align-content: start; padding: var(--s4) 0 0; border-top: 3px solid var(--gold); }
+.strumenti li::before { content: "0" counter(s); font: 600 13px/1 var(--text); letter-spacing: 0.2em; color: var(--gold); }
+.strumenti b { font: 600 clamp(22px, 2vw, 28px)/1.1 var(--display); }
+.strumenti span { font-size: 17px; line-height: 1.5; color: rgb(var(--bone-rgb) / 0.85); }
+.rad--scuro .strumenti { max-width: 980px; }
+@media (max-width: 860px) { .strumenti { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .strumenti { grid-template-columns: 1fr; } }
+.tappe { max-width: 1040px; }
+.tappa { display: grid; grid-template-columns: 150px minmax(0, 1fr); gap: var(--s4) var(--s8); padding: var(--s8) 0; border-top: 1px dotted rgb(var(--gold-rgb) / 0.55); text-align: left; }
+.tappa:last-of-type { border-bottom: 1px dotted rgb(var(--gold-rgb) / 0.55); }
+.tappa__anno { margin: 0 !important; font: 600 clamp(34px, 4vw, 54px)/1 var(--display) !important; color: var(--gold) !important; }
+.tappa__testo h3 { margin: 0 0 var(--s2); font: 600 clamp(24px, 2.4vw, 32px)/1.1 var(--display); }
+.tappa__testo p { margin: 0; }
+.tappa__foti { grid-column: 2; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); align-items: start; }
+.tappa__foti--una { grid-template-columns: minmax(0, 320px); }
+.tappa__foti--quattro { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.tappa__foto { margin: 0; display: grid; gap: 6px; }
+.tappa__foto button { display: block; width: 100%; padding: 0; border: 0; background: var(--panel); cursor: zoom-in; box-shadow: 0 0 0 1px rgb(var(--gold-rgb) / 0.45); overflow: hidden; }
+.tappa__foto img { display: block; width: 100%; height: auto; transition: transform 400ms var(--ease); }
+.tappa__foto button:hover img { transform: scale(1.03); }
+.tappa__foto figcaption { font: italic 400 15px/1.35 var(--display); color: rgb(var(--bone-rgb) / 0.75); }
+@media (max-width: 760px) { .tappa { grid-template-columns: 1fr; gap: var(--s3); } .tappa__foti, .tappa__foti--quattro { grid-column: 1; grid-template-columns: repeat(2, minmax(0, 1fr)); } .tappa__foti--una { grid-template-columns: minmax(0, 320px); } }
+
+/* due video affiancati */
+.ar-due { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s8); margin-bottom: var(--s8); }
+@media (max-width: 860px) { .ar-due { grid-template-columns: 1fr; } }
+
+/* ---------- Natura e territorio: stesso sito, colori di bosco e acqua al posto del teatro ---------- */
+body.nat { --ink: #06130F; --bone: #E4EFE6; --gold: #7CCDA4; --terra: #3E9C86; --bone-rgb: 228 239 230; --gold-rgb: 124 205 164; --ink-rgb: 6 19 15;
+  --panel: #0C211B; --bg: #071510; --hero: #10382C; --bar-bg: #06110D; --dim: #040D0A; }
+html[data-tema="chiaro"] body.nat { --ink: #F4F8F2; --bone: #10261D; --gold: #2A7653; --terra: #2A7653; --bone-rgb: 16 38 29; --gold-rgb: 42 118 83; --ink-rgb: 244 248 242;
+  --panel: #FFFFFF; --bg: #EEF5EC; --hero: #D8EBDD; --bar-bg: #EEF5EC; --dim: #EEF5EC; }
+html[data-tema="chiaro"]:has(body.nat) { background: #EEF5EC; color-scheme: light; }
+html[data-tema="chiaro"] body.nat .st-hero { background: radial-gradient(120% 80% at 50% 0%, #CFE8D8 0%, #EEF5EC 60%, #EEF5EC 100%); }
+html[data-tema="chiaro"] body.nat .st-fine { background: radial-gradient(90% 70% at 50% 100%, #CFE8D8 0%, #EEF5EC 70%); }
+html[data-tema="chiaro"] body.nat :is(.lb) { --bone: #E4EFE6; --gold: #7CCDA4; --bone-rgb: 228 239 230; --gold-rgb: 124 205 164; --ink: #06130F; }
+html[data-tema="chiaro"] body.nat .lb::backdrop { background: rgb(6 19 15 / 0.92); }
+.nat .st-hero { background: radial-gradient(120% 80% at 50% 0%, var(--hero) 0%, var(--panel) 55%, var(--bg) 100%); }
+.nat .ar-main video { box-shadow: 0 0 0 1px rgb(var(--gold-rgb) / 0.55), 0 30px 80px rgb(0 20 12 / 0.55); }
+.nat .strumenti--nat { margin-bottom: 0; }
+.nat .galleria button { box-shadow: 0 0 0 1px rgb(var(--gold-rgb) / 0.5); }
+.cat__col--nat { border-top-color: #7CCDA4; }
+.cat__col--nat .cat__card:hover { box-shadow: 0 0 0 2px #7CCDA4; }

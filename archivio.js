@@ -16,9 +16,9 @@
   /* foto in grande */
   /* ogni foto ha il suo numero (data-photo): l'ordine nella pagina non conta */
   const items = [];
-  document.querySelectorAll(".galleria li").forEach((li) => {
+  document.querySelectorAll(".galleria li, .tappa__foto").forEach((li) => {
     const img = li.querySelector("img"), btn = li.querySelector("button[data-photo]");
-    if (btn) items[+btn.dataset.photo] = { src: img.getAttribute("src"), alt: img.alt, cap: li.querySelector("p").textContent };
+    if (btn) items[+btn.dataset.photo] = { src: btn.dataset.full || img.getAttribute("src"), alt: img.alt, cap: (li.querySelector("p") || li.querySelector("figcaption")).textContent };
   });
   const lb = document.getElementById("lb"), lbImg = document.getElementById("lb-img"), lbCap = document.getElementById("lb-cap");
   let cur = 0;
