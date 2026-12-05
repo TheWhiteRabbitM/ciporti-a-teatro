@@ -438,3 +438,16 @@ html[data-tema="chiaro"] body.nat .lb::backdrop { background: rgb(6 19 15 / 0.92
 .nat .galleria button { box-shadow: 0 0 0 1px rgb(var(--gold-rgb) / 0.5); }
 .cat__col--nat { border-top-color: #7CCDA4; }
 .cat__col--nat .cat__card:hover { box-shadow: 0 0 0 2px #7CCDA4; }
+
+/* pagina Ambiente */
+.strumenti--sei { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 1100px; row-gap: var(--s8, 40px); }
+.strumenti--sei li::before { content: "0" counter(s); }
+.rad .amb-intro { max-width: 62ch; margin: 0 auto var(--s4, 16px); text-align: left; }
+.amb-foto { grid-column: auto; margin: var(--s8, 40px) auto; max-width: 980px; }
+.tappa__foti--tre { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tappa__foti--due { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 720px; }
+@media (max-width: 860px) { .strumenti--sei { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .strumenti--sei { grid-template-columns: 1fr; } .tappa__foti--tre { grid-template-columns: 1fr; } .tappa__foti--due { grid-template-columns: 1fr; } .amb-foto { margin-inline: 0; } }
+.amb-testo, .amb-chiusa { padding-block: var(--s8, 40px); }
+.amb-chiusa { padding-top: var(--s10, 56px); }
+.amb-foto { margin-block: var(--s6, 28px); }
