@@ -208,7 +208,7 @@ em { font-style: italic; font-weight: 400; }
 @media (min-width: 1280px) { .bar__more { display: inline; } }
 
 /* telefono e tablet: il menu diventa un pannello */
-@media (max-width: 1299px) {
+@media (max-width: 1439px) {
   .has-menu .bar__toggle { display: inline-flex; }
   .has-menu .bar__nav { position: fixed; left: 0; right: 0; top: var(--bar-h); z-index: 19; flex-direction: column; align-items: stretch; gap: 0; max-height: calc(100vh - var(--bar-h)); max-height: calc(100svh - var(--bar-h)); overflow-y: auto; padding: var(--s2) var(--edge) var(--s8); background: var(--bg); border-top: 2px solid var(--gold); box-shadow: 0 30px 60px rgb(0 0 0 / 0.6);
     visibility: hidden; opacity: 0; transform: translateY(-10px); transition: opacity 200ms var(--ease), transform 240ms var(--ease), visibility 0s linear 240ms; }

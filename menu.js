@@ -7,7 +7,7 @@
   if (!btn || !nav) return;
   root.classList.add("has-menu");
   btn.hidden = false;
-  const mq = window.matchMedia("(max-width: 1299px)");
+  const mq = window.matchMedia("(max-width: 1439px)");
   const bar = document.getElementById("bar");
   const setH = () => bar.style.setProperty("--bar-h", bar.offsetHeight + "px");
   setH(); window.addEventListener("resize", setH);
