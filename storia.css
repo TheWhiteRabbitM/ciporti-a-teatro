@@ -451,3 +451,6 @@ html[data-tema="chiaro"] body.nat .lb::backdrop { background: rgb(6 19 15 / 0.92
 .amb-testo, .amb-chiusa { padding-block: var(--s8, 40px); }
 .amb-chiusa { padding-top: var(--s10, 56px); }
 .amb-foto { margin-block: var(--s6, 28px); }
+.amb-pulizia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4, 16px); max-width: 980px; margin: var(--s6, 28px) auto; align-items: start; }
+.amb-pulizia__grande { grid-column: 1 / -1; }
+@media (max-width: 560px) { .amb-pulizia { grid-template-columns: 1fr; } }

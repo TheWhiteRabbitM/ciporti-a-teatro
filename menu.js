@@ -7,7 +7,7 @@
   if (!btn || !nav) return;
   root.classList.add("has-menu");
   btn.hidden = false;
-  const mq = window.matchMedia("(max-width: 1439px)");
+  const mq = window.matchMedia("(max-width: 1099px)");
   const bar = document.getElementById("bar");
   const setH = () => bar.style.setProperty("--bar-h", bar.offsetHeight + "px");
   setH(); window.addEventListener("resize", setH);
@@ -20,7 +20,18 @@
     if (!open && focusBtn) btn.focus();
   };
   /* chiuso, il pannello non deve prendere il fuoco da tastiera */
-  const sync = () => { if (mq.matches) nav.toggleAttribute("inert", !nav.classList.contains("is-open")); else nav.removeAttribute("inert"); };
+  const grps = [...nav.querySelectorAll(".bar__grp")];
+  const chiudiGrp = (except) => grps.forEach((g) => { if (g !== except) { g.classList.remove("is-open"); g.querySelector(".bar__grpbtn").setAttribute("aria-expanded", "false"); } });
+  grps.forEach((g) => g.querySelector(".bar__grpbtn").addEventListener("click", () => {
+    if (mq.matches) return;
+    chiudiGrp(g); const o = g.classList.toggle("is-open"); g.querySelector(".bar__grpbtn").setAttribute("aria-expanded", String(o));
+  }));
+  document.addEventListener("click", (e) => { if (!e.target.closest(".bar__grp")) chiudiGrp(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") chiudiGrp(); });
+  const sync = () => {
+    if (mq.matches) nav.toggleAttribute("inert", !nav.classList.contains("is-open")); else nav.removeAttribute("inert");
+    grps.forEach((g) => { const b = g.querySelector(".bar__grpbtn"); b.tabIndex = mq.matches ? -1 : 0; b.setAttribute("aria-expanded", String(mq.matches)); });
+  };
   btn.addEventListener("click", () => { set(!nav.classList.contains("is-open")); sync(); });
   nav.addEventListener("click", (e) => { if (e.target.closest("a")) { set(false); sync(); } });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("is-open")) { set(false, true); sync(); } });
