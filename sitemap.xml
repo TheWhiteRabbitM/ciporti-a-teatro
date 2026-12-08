@@ -103,4 +103,10 @@
       <image:loc>https://ciportiateatro.it/assets/archivio/natura/natura-01.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://ciportiateatro.it/walter-de-navazio.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

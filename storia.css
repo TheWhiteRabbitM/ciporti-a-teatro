@@ -454,3 +454,14 @@ html[data-tema="chiaro"] body.nat .lb::backdrop { background: rgb(6 19 15 / 0.92
 .amb-pulizia { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4, 16px); max-width: 980px; margin: var(--s6, 28px) auto; align-items: start; }
 .amb-pulizia__grande { grid-column: 1 / -1; }
 @media (max-width: 560px) { .amb-pulizia { grid-template-columns: 1fr; } }
+
+/* Walter de Navazio: i quadri restano interi, senza tagli */
+.nav-hero__ritratto { width: 132px; height: 158px; object-fit: cover; border-radius: 50%; box-shadow: 0 0 0 3px var(--gold), 0 14px 30px rgb(0 0 0 / 0.4); }
+.rad.nav-opere { max-width: 1180px; }
+.galleria--quadri { display: block; columns: 3; column-gap: var(--s6); margin-top: var(--s8); }
+.galleria--quadri li { break-inside: avoid; margin-bottom: var(--s6); }
+.galleria--quadri button { aspect-ratio: auto; }
+.galleria--quadri img { height: auto; }
+@media (max-width: 900px) { .galleria--quadri { columns: 2; column-gap: var(--s4); } }
+@media (max-width: 520px) { .galleria--quadri { columns: 1; } }
+
